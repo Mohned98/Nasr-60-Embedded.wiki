@@ -8,7 +8,7 @@
 
 ![Screenshot 2023-08-31 040722](https://github.com/Mohned98/Nasr-60-Embedded/assets/36314326/b46f14aa-f83b-4dd0-8916-38e69e1677e4)
 
-5. After Eclipse is launched you need to make some configurations before you can make a project. Open window -> _Preferences -> AVR -> Paths_ and modify each path by clicking on it then clicking the edit button with the paths explained in the following image.
+5. After Eclipse is launched you need to make some configurations before you can make a project. Open window -> _Preferences -> AVR -> Paths_ and modify each path by clicking on it and then clicking the edit button with the paths explained in the following image.
    > The path depends on the place where you put the folder in step 2 (try that the path not to include any spaces)
 
 
@@ -44,8 +44,9 @@ The last step you need to install a driver so your laptop can recognize the AVR 
 
 
 ***
-
-**We will test the kit with this sample code which blinks the LED2**
+# Testing AVR environment
+1. Create your main.c
+2. We will test the kit with this sample code which blinks the LED2
 
 ```
 #include <avr/io.h>
@@ -65,3 +66,4 @@ int main(void) {
 }
 
 ```
+3. Build the project (ctrl+B) then flash it using the `Upload Project to target device` button or AVR drop list
